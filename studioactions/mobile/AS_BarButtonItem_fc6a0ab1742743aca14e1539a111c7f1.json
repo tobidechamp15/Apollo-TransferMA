@@ -1,0 +1,22 @@
+{
+    "AS_BarButtonItem_fc6a0ab1742743aca14e1539a111c7f1": {
+        "id": "AS_BarButtonItem_fc6a0ab1742743aca14e1539a111c7f1",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__i801627af6dd429ea515348a289acdbc",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "selectAllAccount",
+            "display": "selectAllAccount",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

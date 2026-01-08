@@ -1,0 +1,23 @@
+{
+    "AS_FlexContainer_hd354ac047ae42feaf6f3acd9236ca65": {
+        "id": "AS_FlexContainer_hd354ac047ae42feaf6f3acd9236ca65",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmTransferDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "d8f8e12cb4ae4e8ba884a70f950a999a"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ge28ccbf6d894601bfb209735ca49680",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"Telebirr\", kony.i18n.getLocalizedString(\"cs.apollo.SendToTelebirr\"));",
+            "parentId": null
+        }]
+    }
+}

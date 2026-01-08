@@ -1,0 +1,151 @@
+{
+    "classname": "PayeeIdentification",
+    "definitions": {
+        "apis": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "ec0aee306e3c4fe298ad7a8497df9f7f",
+                    "paramList": [
+                        {
+                            "name": "context"
+                        }
+                    ],
+                    "propertyKey": "setContext",
+                    "pw": {
+                        "displayName": "setContext",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d7948ea53ee3479880ea3615d5de0468",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "h78aad9450d64c0a82b2cedb66008724",
+                    "paramList": [],
+                    "propertyKey": "getData",
+                    "pw": {
+                        "displayName": "getData",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d7948ea53ee3479880ea3615d5de0468",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ea9009b7bc7641319f90d4d6dcadefcf",
+                    "paramList": [],
+                    "propertyKey": "disableInputFields",
+                    "pw": {
+                        "displayName": "disableInputFields",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d7948ea53ee3479880ea3615d5de0468",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ec2d579e2a3d4dffbf395d07572a3bf7",
+                    "paramList": [],
+                    "propertyKey": "enableInputFields",
+                    "pw": {
+                        "displayName": "enableInputFields",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d7948ea53ee3479880ea3615d5de0468",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "events": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "hbccb9687c6840b8893033b1fff1fc93",
+                    "paramList": [
+                        {
+                            "name": "isValid"
+                        }
+                    ],
+                    "propertyIndex": 1,
+                    "propertyKey": "validateCallback",
+                    "pw": {
+                        "displayName": "validateCallback",
+                        "toolTip": "validateCallback",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d7948ea53ee3479880ea3615d5de0468",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "bceb7ba5e5fd401aa2247bfea6b0a7f1",
+                    "paramList": [],
+                    "propertyIndex": 2,
+                    "propertyKey": "subscribeToTouchEnd",
+                    "pw": {
+                        "displayName": "subscribeToTouchEnd",
+                        "toolTip": "subscribeInfoPopup",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d7948ea53ee3479880ea3615d5de0468",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "hca2dc5581e8408cb6e43995f079c0be",
+                    "paramList": [],
+                    "propertyIndex": 3,
+                    "propertyKey": "updateTouchEndSubscriber",
+                    "pw": {
+                        "displayName": "updateTouchEndSubscriber",
+                        "toolTip": "updateInfoPopup",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d7948ea53ee3479880ea3615d5de0468",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "groups": {
+            "apis": [
+                "General"
+            ],
+            "events": [],
+            "properties": [],
+            "widgets": []
+        },
+        "properties": {
+            "custom": [
+                {
+                    "access": "Read",
+                    "defaultValue": true,
+                    "group": "General",
+                    "kuid": "e9ed1f8987a9473b9b7d2d339d42a54e",
+                    "originalPropertyKey": "isValid",
+                    "orignalPropertyType": "custom",
+                    "propertyIndex": 1,
+                    "propertyKey": "isValid",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "isValid",
+                        "toolTip": "is valid",
+                        "uiRepresentation": "Label-Radiobuttongroup"
+                    },
+                    "srcWgtKUID": "d7948ea53ee3479880ea3615d5de0468",
+                    "type": "boolean",
+                    "value": "true/false"
+                }
+            ],
+            "passthrough": []
+        },
+        "widgets": {
+            "expose": [],
+            "passthrough": []
+        }
+    },
+    "namespace": "com.InfinityOLB.Transfers",
+    "version": "1.0.0"
+}

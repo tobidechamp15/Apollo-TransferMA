@@ -1,0 +1,89 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s24c92fc23b14f5484b693ee9b8a9b35",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "80%"
+    },
+    "allboxes": [],
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "children": [
+        "flxSearchTag1",
+        "flxSearchTag2",
+        "flxSearchTag3",
+        "flxSearchTag4",
+        "flxSearchTag5",
+        "flxSearchTag6",
+        "flxSearchTag7",
+        "flxSearchTag8",
+        "flxSearchTag9"
+    ],
+    "clipbounds": true,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxSearchItemMobile",
+    "info": null,
+    "isvisible": false,
+    "kuid": "b7c3c22e2d84481384f4ad901e73a810",
+    "layouttype": 4,
+    "minheight": {
+        "type": "string",
+        "value": "35dp"
+    },
+    "name": "kony.ui.FlexContainer",
+    "parent": "flxSearchItems",
+    "pf": "frmScheduledPaymentsEurNew",
+    "responsiveData": {
+        "b1": {
+            "width": {
+                "type": "string",
+                "value": "100%"
+            }
+        },
+        "b2": {
+            "width": {
+                "type": "string",
+                "value": "100%"
+            }
+        },
+        "b3": {
+            "isVisible": true,
+            "width": {
+                "type": "string",
+                "value": "100%"
+            }
+        }
+    },
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1,
+    "zindex": 1
+}

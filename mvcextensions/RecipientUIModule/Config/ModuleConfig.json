@@ -1,0 +1,179 @@
+{
+    "Forms": {
+        "mobile": {
+            "frmAcknowledgement": {
+                "Controller": "RecipientUIModule/frmAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmAcknowledgement",
+                "friendlyName": "frmAcknowledgement"
+            },
+            "frmAddBenRoutNo": {
+                "Controller": "RecipientUIModule/frmAddBenRoutNoController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmAddBenRoutNo",
+                "friendlyName": "frmAddBenRoutNo"
+            },
+            "frmBenAccountType": {
+                "Controller": "RecipientUIModule/frmBenAccountTypeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmBenAccountType",
+                "friendlyName": "frmBenAccountType"
+            },
+            "frmBenAccountTypeSelect": {
+                "Controller": "RecipientUIModule/frmBenAccountTypeSelectController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmBenAccountTypeSelect",
+                "friendlyName": "frmBenAccountTypeSelect"
+            },
+            "frmBenCountry": {
+                "Controller": "RecipientUIModule/frmBenCountryController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmBenCountry",
+                "friendlyName": "frmBenCountry"
+            },
+            "frmBenName": {
+                "Controller": "RecipientUIModule/frmBenNameController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmBenName",
+                "friendlyName": "frmBenName"
+            },
+            "frmBenSwiftCode": {
+                "Controller": "RecipientUIModule/frmBenSwiftCodeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmBenSwiftCode",
+                "friendlyName": "frmBenSwiftCode"
+            },
+            "frmBenVerifyDetails": {
+                "Controller": "RecipientUIModule/frmBenVerifyDetailsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmBenVerifyDetails",
+                "friendlyName": "frmBenVerifyDetails"
+            },
+            "frmEnterBenAccNo": {
+                "Controller": "RecipientUIModule/frmEnterBenAccNoController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmEnterBenAccNo",
+                "friendlyName": "frmEnterBenAccNo"
+            },
+            "frmEnterBenAccNumorIBAN": {
+                "Controller": "RecipientUIModule/frmEnterBenAccNumorIBANController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmEnterBenAccNumorIBAN",
+                "friendlyName": "frmEnterBenAccNumorIBAN"
+            },
+            "frmManageEditRecipient": {
+                "Controller": "RecipientUIModule/frmManageEditRecipientController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmManageEditRecipient",
+                "friendlyName": "frmManageEditRecipient"
+            },
+            "frmManageP2pRecipient": {
+                "Controller": "RecipientUIModule/frmManageP2pRecipientController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmManageP2pRecipient",
+                "friendlyName": "frmManageP2pRecipient"
+            },
+            "frmManageRecipientList": {
+                "Controller": "RecipientUIModule/frmManageRecipientListController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmManageRecipientList",
+                "friendlyName": "frmManageRecipientList"
+            },
+            "frmManageRecipientType": {
+                "Controller": "RecipientUIModule/frmManageRecipientTypeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmManageRecipientType",
+                "friendlyName": "frmManageRecipientType"
+            },
+            "frmManageTransferRecipient": {
+                "Controller": "RecipientUIModule/frmManageTransferRecipientController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmManageTransferRecipient",
+                "friendlyName": "frmManageTransferRecipient"
+            },
+            "frmManageTransferRecipientInfo": {
+                "Controller": "RecipientUIModule/frmManageTransferRecipientInfoController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmManageTransferRecipientInfo",
+                "friendlyName": "frmManageTransferRecipientInfo"
+            },
+            "frmP2PRecEmail": {
+                "Controller": "RecipientUIModule/frmP2PRecEmailController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmP2PRecEmail",
+                "friendlyName": "frmP2PRecEmail"
+            },
+            "frmP2PRecPhoneNo": {
+                "Controller": "RecipientUIModule/frmP2PRecPhoneNoController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmP2PRecPhoneNo",
+                "friendlyName": "frmP2PRecPhoneNo"
+            },
+            "frmP2PRecipientName": {
+                "Controller": "RecipientUIModule/frmP2PRecipientNameController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmP2PRecipientName",
+                "friendlyName": "frmP2PRecipientName"
+            },
+            "frmP2PVerifyDetails": {
+                "Controller": "RecipientUIModule/frmP2PVerifyDetailsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmP2PVerifyDetails",
+                "friendlyName": "frmP2PVerifyDetails"
+            },
+            "frmReEnterBenAccNo": {
+                "Controller": "RecipientUIModule/frmReEnterBenAccNoController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmReEnterBenAccNo",
+                "friendlyName": "frmReEnterBenAccNo"
+            },
+            "frmReEnterBenAccNumorIBAN": {
+                "Controller": "RecipientUIModule/frmReEnterBenAccNumorIBANController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmReEnterBenAccNumorIBAN",
+                "friendlyName": "frmReEnterBenAccNumorIBAN"
+            },
+            "frmRegP2PContactType": {
+                "Controller": "RecipientUIModule/frmRegP2PContactTypeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "RecipientUIModule/frmRegP2PContactType",
+                "friendlyName": "frmRegP2PContactType"
+            }
+        }
+    },
+    "ModuleName": "RecipientUIModule",
+    "ModuleType": "UIModule",
+    "PresentationControllerConfig": {
+        "Default": {
+            "PresentationControllerClass": "RecipientUIModule/PresentationControllers/PresentationController",
+            "PresentationExtensions": []
+        },
+        "Mobile": {
+            "PresentationControllerClass": "RecipientUIModule/PresentationControllers/PresentationController_Mobile",
+            "PresentationExtensions": []
+        }
+    }
+}

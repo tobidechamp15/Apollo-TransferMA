@@ -1,0 +1,73 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s24c92fc23b14f5484b693ee9b8a9b35",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "allboxes": [],
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "children": [
+        "lblAddressLabel",
+        "imgBeneArrow",
+        "lblAddress1",
+        "lblAddress2",
+        "flxBuildingNumber",
+        "flxStreetName",
+        "flxPostBox",
+        "flxMobile",
+        "flxEmail",
+        "flxCity",
+        "flxState",
+        "flxCountry",
+        "flxPostalCode",
+        "flxAddressGap"
+    ],
+    "clipbounds": true,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxAddress",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "f92d8a2a0c2a4ae4b7f12fb1429e4728",
+    "layouttype": 4,
+    "name": "kony.ui.FlexContainer",
+    "parent": "flxConfirmationDetails",
+    "pf": "userwidgetmodel",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1,
+    "zindex": 1
+}

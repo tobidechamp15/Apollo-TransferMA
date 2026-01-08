@@ -1,0 +1,88 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizTextBox2",
+    "DNDConfig": null,
+    "Default": {
+        "contentAlignment": 5
+    },
+    "_height_": {
+        "type": "string",
+        "value": "6%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_padding_": [
+        3,
+        0,
+        0,
+        0
+    ],
+    "_placeholder_": "Enter amount",
+    "_skin_": "sf48e50e702646f180f37c8505da7271",
+    "_text_": "",
+    "_top_": {
+        "type": "string",
+        "value": "10%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "85%"
+    },
+    "android": {
+        "contentAlignment": 5,
+        "psp": {
+            "keyboardActionLabel": 1
+        }
+    },
+    "autocapitalize": "none",
+    "autocomplete": false,
+    "autocorrect": false,
+    "autofilter": false,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerheight": "",
+    "containerheightmode": 1,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "focusskin": "sf48e50e702646f180f37c8505da7271",
+    "id": "txtTransferAmount",
+    "info": null,
+    "iphone": {
+        "contentAlignment": 5,
+        "psp": {
+            "keyboardActionLabel": 1,
+            "showClearButton": false,
+            "showCloseButton": false,
+            "showProgressIndicator": false
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "keyboardactionlabel": 1,
+    "keyboardstyle": "number",
+    "keyboardtype": "A",
+    "kuid": "i0adddfcfbaa4f9ab0be1570c69b4bca",
+    "mode": "N",
+    "name": "kony.ui.TextBox2",
+    "parent": "flxMainContainer",
+    "pf": "frmTransferAmount",
+    "placeholderi18n": "cs.apollo.EnterAmountPlaceholcer",
+    "placeholderskin": "sb8ba3fb42f64222b6ad66607e723b68",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "securetextentry": false,
+    "textinputmode": "N",
+    "tooltip": "",
+    "viewtype": "default",
+    "wType": "TextField"
+}

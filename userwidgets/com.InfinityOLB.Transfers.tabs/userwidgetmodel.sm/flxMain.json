@@ -1,0 +1,120 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "50dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s29f2a8aaae44b5cbff5a845f2a24f15",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "accessibilityconfig": {
+        "a11yARIA": {
+            "role": "tablist"
+        }
+    },
+    "allboxes": [],
+    "canUpdateUI": true,
+    "centery": {
+        "type": "number",
+        "value": ""
+    },
+    "children": [
+        "btnTab1",
+        "btnTab2",
+        "btnTab3",
+        "btnTab4"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "desktop": {
+        "responsiveconfig": {
+            "offset": {
+                "b1": 0,
+                "b2": 0,
+                "b3": 0
+            },
+            "span": {
+                "b1": 12,
+                "b2": 4,
+                "b3": 6
+            }
+        }
+    },
+    "desktopweb": {
+        "render": true
+    },
+    "enablescrolling": true,
+    "id": "flxMain",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "g8862e76adb1436e8f8098073485773b",
+    "layouttype": 3,
+    "mobile": {
+        "responsiveconfig": {
+            "offset": {
+                "landscape": 0,
+                "portrait": 0
+            },
+            "span": {
+                "landscape": 6,
+                "portrait": 12
+            }
+        }
+    },
+    "name": "kony.ui.FlexContainer",
+    "parent": "tabs",
+    "pf": "userwidgetmodel",
+    "responsiveData": {
+        "b3": {
+            "centerY": {
+                "type": "string",
+                "value": "50%"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "tablet": {
+        "responsiveconfig": {
+            "offset": {
+                "landscape": 0,
+                "portrait": 0
+            },
+            "span": {
+                "landscape": 3,
+                "portrait": 6
+            }
+        }
+    },
+    "wType": "FlexContainer",
+    "widgetalignment": 1,
+    "zindex": 1
+}

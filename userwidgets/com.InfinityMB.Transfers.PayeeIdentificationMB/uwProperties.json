@@ -1,0 +1,91 @@
+{
+    "classname": "PayeeIdentificationMB",
+    "definitions": {
+        "apis": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "ed3b479bfea54aac9cc76e3712b2c281",
+                    "paramList": [],
+                    "propertyKey": "setContext",
+                    "pw": {
+                        "displayName": "setContext",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "b7586071a96541ea98b1f9f58200532b",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ib1cff09c38141719513040123876940",
+                    "paramList": [],
+                    "propertyKey": "getData",
+                    "pw": {
+                        "displayName": "getData",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "b7586071a96541ea98b1f9f58200532b",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "events": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "c7495754758f4ea99d1af8c36ce7c6c4",
+                    "paramList": [],
+                    "propertyIndex": 1,
+                    "propertyKey": "onSubmit",
+                    "pw": {
+                        "displayName": "onSubmit",
+                        "toolTip": "onSubmit",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "b7586071a96541ea98b1f9f58200532b",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "groups": {
+            "apis": [
+                "General"
+            ],
+            "events": [],
+            "properties": [],
+            "widgets": []
+        },
+        "properties": {
+            "custom": [
+                {
+                    "access": "Read",
+                    "defaultValue": true,
+                    "group": "General",
+                    "kuid": "f41c52c3a2814dfbb0e77712f42b1c07",
+                    "originalPropertyKey": "isValid",
+                    "orignalPropertyType": "custom",
+                    "propertyIndex": 1,
+                    "propertyKey": "isValid",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "isValid",
+                        "toolTip": "is Valid",
+                        "uiRepresentation": "Label-Radiobuttongroup"
+                    },
+                    "srcWgtKUID": "b7586071a96541ea98b1f9f58200532b",
+                    "type": "boolean",
+                    "value": "true/false"
+                }
+            ],
+            "passthrough": []
+        },
+        "widgets": {
+            "expose": [],
+            "passthrough": []
+        }
+    },
+    "namespace": "com.InfinityMB.Transfers",
+    "version": "1.0.0"
+}

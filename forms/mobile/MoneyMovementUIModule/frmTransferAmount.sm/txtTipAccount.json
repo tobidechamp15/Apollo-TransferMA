@@ -1,0 +1,84 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizTextBox2",
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_height_": {
+        "type": "string",
+        "value": "40dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_padding_": [
+        3,
+        0,
+        0,
+        0
+    ],
+    "_placeholder_": "Enter account / phone number",
+    "_skin_": "s953267533054917915ea0c08313d6e3",
+    "_text_": "",
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "android": {
+        "psp": {
+            "keyboardActionLabel": 4
+        }
+    },
+    "autocapitalize": "none",
+    "autocomplete": false,
+    "autocorrect": false,
+    "autofilter": false,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerheight": "",
+    "containerheightmode": 1,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "focusskin": "s953267533054917915ea0c08313d6e3",
+    "id": "txtTipAccount",
+    "info": null,
+    "iphone": {
+        "psp": {
+            "inputAccessoryViewType": 3,
+            "keyboardActionLabel": 4,
+            "showClearButton": false,
+            "showCloseButton": false,
+            "showProgressIndicator": false
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "keyboardactionlabel": 4,
+    "keyboardstyle": "digitpad",
+    "keyboardtype": "A",
+    "kuid": "ec7093ba1fbe4f9781d9efe5378ba45f",
+    "mode": "N",
+    "name": "kony.ui.TextBox2",
+    "parent": "flxTipDetail",
+    "pf": "frmTransferAmount",
+    "placeholderi18n": "cs.apollo.EnterAccountOrPhone",
+    "placeholderskin": "s287610a266247afbb6ffd8b945ed7da",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "securetextentry": false,
+    "textinputmode": "N",
+    "tooltip": "",
+    "viewtype": "default",
+    "wType": "TextField"
+}

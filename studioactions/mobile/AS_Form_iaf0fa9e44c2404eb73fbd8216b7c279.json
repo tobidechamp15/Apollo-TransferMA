@@ -1,0 +1,22 @@
+{
+    "AS_Form_iaf0fa9e44c2404eb73fbd8216b7c279": {
+        "id": "AS_Form_iaf0fa9e44c2404eb73fbd8216b7c279",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "CopyfrmRTGSReceiverName",
+            "type": "forms",
+            "platform": null,
+            "KUID": "j89daf87f74142e18d00894a73f984d9"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_preShow_f5a42e564f2044f3bc5862f14631c112",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.formPreshow();"
+        }]
+    }
+}

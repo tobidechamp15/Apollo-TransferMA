@@ -1,0 +1,22 @@
+{
+    "AS_FlexContainer_e04042ab52394dd6a13d4f00ac1a80b8": {
+        "id": "AS_FlexContainer_e04042ab52394dd6a13d4f00ac1a80b8",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "CopyfrmTransferDashboard",
+            "type": "forms",
+            "platform": null,
+            "KUID": "ffb959a3e4974bcdae6dadc1def505ee"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_dd30ab6d65f34a39b76f53bf42ebbade",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"Telebirr\", kony.i18n.getLocalizedString(\"cs.apollo.SendToTelebirr\"));"
+        }]
+    }
+}

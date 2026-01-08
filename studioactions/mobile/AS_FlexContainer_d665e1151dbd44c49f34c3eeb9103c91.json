@@ -1,0 +1,23 @@
+{
+    "AS_FlexContainer_d665e1151dbd44c49f34c3eeb9103c91": {
+        "id": "AS_FlexContainer_d665e1151dbd44c49f34c3eeb9103c91",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmTransferDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "d8f8e12cb4ae4e8ba884a70f950a999a"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_fd0a0159abdc4caa9928a4e0e0ef0d6c",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"MPesa Trust\", kony.i18n.getLocalizedString(\"cs.apollo.SendToMPesaTrust\"));",
+            "parentId": null
+        }]
+    }
+}

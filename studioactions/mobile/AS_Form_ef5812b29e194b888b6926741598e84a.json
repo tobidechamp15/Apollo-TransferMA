@@ -1,0 +1,23 @@
+{
+    "AS_Form_ef5812b29e194b888b6926741598e84a": {
+        "id": "AS_Form_ef5812b29e194b888b6926741598e84a",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmATMTransactionList",
+            "type": "forms",
+            "platform": null,
+            "KUID": "h787194fcebe4fe1b0b47a16ae5af621"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_e452330ef8274ac5b36b15709b406820",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.formPreshow();",
+            "parentId": null
+        }]
+    }
+}

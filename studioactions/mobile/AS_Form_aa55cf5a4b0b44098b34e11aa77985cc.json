@@ -1,0 +1,23 @@
+{
+    "AS_Form_aa55cf5a4b0b44098b34e11aa77985cc": {
+        "id": "AS_Form_aa55cf5a4b0b44098b34e11aa77985cc",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmTransferAmount",
+            "type": "forms",
+            "platform": null,
+            "KUID": "ee9ca310ee774f2f81f1682bb3458a90"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_d7429666e9a845a2bf03b548075e605f",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.formPostshow();",
+            "parentId": null
+        }]
+    }
+}

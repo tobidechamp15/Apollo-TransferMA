@@ -1,0 +1,26 @@
+{
+    "AS_Form_gaa785f7d365437a9a1e5af0b08e406f": {
+        "id": "AS_Form_gaa785f7d365437a9a1e5af0b08e406f",
+        "type": "ACTION_SEQUENCE",
+        "params": [
+            {
+                "datatype": "collection",
+                "name": "eventobject"
+            }
+        ],
+        "contextObj": {
+            "name": "CopyfrmTransferAmount",
+            "type": "forms",
+            "platform": null,
+            "KUID": "d996c71479024771b55433bcd15c3081"
+        },
+        "language": "js",
+        "actions": [
+            {
+                "id": "ADD_SNIPPET_ide_preShow_h71e52a34956414fb397cbed17a62dd8",
+                "type": "ADD_SNIPPET",
+                "codeSnippet": "this.formPreshow();"
+            }
+        ]
+    }
+}

@@ -1,0 +1,94 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizLabel",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "20dp"
+    },
+    "_margin_": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "s7b013da610149b687ff70100336c9e5",
+    "_text_": "",
+    "_top_": {
+        "type": "string",
+        "value": "80dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_wrapping_": 2,
+    "accessibilityconfig": {
+        "a11yLabel": "Transfer to New Recipient",
+        "tagName": "span",
+        "a11yLabeli18n": "i18n.FastTransfers.TransferToNewRecipient"
+    },
+    "android": {
+        "textStyle": {
+            "letterSpacing": 0,
+            "strikeThrough": false
+        }
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "desktopweb": {
+        "psp": {
+            "hoverSkin": "s139325beb024de193bb98cfade3731e"
+        }
+    },
+    "disabledSkins": {},
+    "id": "lblSendMoneyToNewRecipientTo",
+    "ide_onTouchStart": "AS_Label_fac70f90101844e9824bc606cf71174c",
+    "info": null,
+    "ipad": {
+        "psp": {
+            "wrapping": 2
+        }
+    },
+    "iphone": {
+        "psp": {
+            "wrapping": 2
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "fb7622b191cb43b396415b7a3b440661",
+    "name": "kony.ui.Label",
+    "parent": "flxNoResultsTo",
+    "pf": "frmMakePayment",
+    "responsiveData": {
+        "b1": {
+            "isVisible": false
+        },
+        "b3": {
+            "isVisible": false
+        },
+        "b4": {
+            "isVisible": false
+        },
+        "b5": {
+            "isVisible": false
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "texti18n": "i18n.FastTransfers.TransferToNewRecipient",
+    "tooltip": "",
+    "wType": "Label",
+    "zindex": 1
+}

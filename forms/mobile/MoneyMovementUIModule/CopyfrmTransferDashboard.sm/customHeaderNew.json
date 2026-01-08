@@ -1,0 +1,138 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "7%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s24c92fc23b14f5484b693ee9b8a9b35",
+    "_top_": {
+        "type": "string",
+        "value": "1%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "clipbounds": true,
+    "containerweight": 0,
+    "dataDiffs": {
+        "btnCancel": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h1b9fbaa3bb84a089141d5687625abf0",
+                "srcKUID": "d588cc0539344fa4baee8eff659c721e",
+                "wType": "Button"
+            },
+            "i18n_text": "cs.apollo.Cancel"
+        },
+        "customHeaderNew": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "f98e6affaf04437da5fe613255fe845e",
+                "srcKUID": "h11dbe5a0ea44089bd10cae6c9807a48",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "height": {
+                "Default": {
+                    "type": "string",
+                    "value": "7%"
+                }
+            },
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "1%"
+                }
+            }
+        },
+        "flxBack": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c53bbf1f67c04d4395d7a8744ca2b046",
+                "srcKUID": "fc5e1fbf12e3457bbac54e88e89e4304",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxIcon": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "he271af344c545c7affbf7ce9e0efbad",
+                "srcKUID": "d5a42f3e90374623b6e095eb5a62d9b1",
+                "wType": "FlexContainer"
+            }
+        },
+        "imgBack": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bdc2c2520d234bdea718dd9b45a05a86",
+                "srcKUID": "cbaf36c0b2284d2a870ade570a4f99ac",
+                "wType": "Image"
+            }
+        },
+        "imgIcon": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "dc4af0366f9e493a9abbdc661fe1e57e",
+                "srcKUID": "fe2c534390c846feb124081533f9fa7e",
+                "wType": "Image"
+            }
+        },
+        "lblScreenName": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "fbbc2ed8531e48f89fa151ca89309fcc",
+                "srcKUID": "bd5fff0d56c64e82b14c52c3bf176514",
+                "wType": "Label"
+            },
+            "i18n_text": "cs.apollo.Transfer",
+            "text": "Transfer"
+        }
+    },
+    "enablescrolling": true,
+    "id": "customHeaderNew",
+    "info": null,
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "f98e6affaf04437da5fe613255fe845e",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxMainView",
+    "pf": "CopyfrmTransferDashboard",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "h11dbe5a0ea44089bd10cae6c9807a48",
+    "wType": "UserWidgetInstance",
+    "zindex": 1
+}

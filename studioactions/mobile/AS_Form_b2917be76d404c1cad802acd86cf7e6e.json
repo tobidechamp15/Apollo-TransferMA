@@ -1,0 +1,23 @@
+{
+    "AS_Form_b2917be76d404c1cad802acd86cf7e6e": {
+        "id": "AS_Form_b2917be76d404c1cad802acd86cf7e6e",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmOtherBankList",
+            "type": "forms",
+            "platform": "",
+            "KUID": "jffe0713ea7b4692b654a456cb8bee73"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_eec87e4f3286402e9a92eb6d18505cf6",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.formInit();",
+            "parentId": null
+        }]
+    }
+}

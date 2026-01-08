@@ -1,0 +1,214 @@
+{
+    "Forms": {
+        "mobile": {
+            "frmATMTransactionList": {
+                "Controller": "MoneyMovementUIModule/frmATMTransactionListController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmATMTransactionList",
+                "friendlyName": "frmATMTransactionList"
+            },
+            "frmDirectDebitsDetails": {
+                "Controller": "MoneyMovementUIModule/frmDirectDebitsDetailsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmDirectDebitsDetails",
+                "friendlyName": "frmDirectDebitsDetails"
+            },
+            "frmMMActivateP2PTransfer": {
+                "Controller": "MoneyMovementUIModule/frmMMActivateP2PTransferController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMActivateP2PTransfer",
+                "friendlyName": "frmMMActivateP2PTransfer"
+            },
+            "frmMMConfirmation": {
+                "Controller": "MoneyMovementUIModule/frmMMConfirmationController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMConfirmation",
+                "friendlyName": "frmMMConfirmation"
+            },
+            "frmMMDuration": {
+                "Controller": "MoneyMovementUIModule/frmMMDurationController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMDuration",
+                "friendlyName": "frmMMDuration"
+            },
+            "frmMMEndDate": {
+                "Controller": "MoneyMovementUIModule/frmMMEndDateController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMEndDate",
+                "friendlyName": "frmMMEndDate"
+            },
+            "frmMMFrequency": {
+                "Controller": "MoneyMovementUIModule/frmMMFrequencyController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMFrequency",
+                "friendlyName": "frmMMFrequency"
+            },
+            "frmMMNumberOfTransfers": {
+                "Controller": "MoneyMovementUIModule/frmMMNumberOfTransfersController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMNumberOfTransfers",
+                "friendlyName": "frmMMNumberOfTransfers"
+            },
+            "frmMMReview": {
+                "Controller": "MoneyMovementUIModule/frmMMReviewController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMReview",
+                "friendlyName": "frmMMReview"
+            },
+            "frmMMSelectCurrency": {
+                "Controller": "MoneyMovementUIModule/frmMMSelectCurrencyController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMSelectCurrency",
+                "friendlyName": "frmMMSelectCurrency"
+            },
+            "frmMMStartDate": {
+                "Controller": "MoneyMovementUIModule/frmMMStartDateController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMStartDate",
+                "friendlyName": "frmMMStartDate"
+            },
+            "frmMMTransactionDetails": {
+                "Controller": "MoneyMovementUIModule/frmMMTransactionDetailsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMTransactionDetails",
+                "friendlyName": "frmMMTransactionDetails"
+            },
+            "frmMMTransferAmount": {
+                "Controller": "MoneyMovementUIModule/frmMMTransferAmountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMTransferAmount",
+                "friendlyName": "frmMMTransferAmount"
+            },
+            "frmMMTransferFromAccount": {
+                "Controller": "MoneyMovementUIModule/frmMMTransferFromAccountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMTransferFromAccount",
+                "friendlyName": "frmMMTransferFromAccount"
+            },
+            "frmMMTransferToAccount": {
+                "Controller": "MoneyMovementUIModule/frmMMTransferToAccountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMTransferToAccount",
+                "friendlyName": "frmMMTransferToAccount"
+            },
+            "frmMMTransfers": {
+                "Controller": "MoneyMovementUIModule/frmMMTransfersController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMTransfers",
+                "friendlyName": "frmMMTransfers"
+            },
+            "frmMMVerifyP2PDetails": {
+                "Controller": "MoneyMovementUIModule/frmMMVerifyP2PDetailsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMMVerifyP2PDetails",
+                "friendlyName": "frmMMVerifyP2PDetails"
+            },
+            "frmOtherBankList": {
+                "Controller": "MoneyMovementUIModule/frmOtherBankListController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmOtherBankList",
+                "friendlyName": "frmOtherBankList"
+            },
+            "frmRTGSReceiverName": {
+                "Controller": "MoneyMovementUIModule/frmRTGSReceiverNameController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmRTGSReceiverName",
+                "friendlyName": "frmRTGSReceiverName"
+            },
+            "frmRecurringDetails": {
+                "Controller": "MoneyMovementUIModule/frmRecurringDetailsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmRecurringDetails",
+                "friendlyName": "frmRecurringDetails"
+            },
+            "frmTransferActivitiesDirectDebits": {
+                "Controller": "MoneyMovementUIModule/frmTransferActivitiesDirectDebitsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmTransferActivitiesDirectDebits",
+                "friendlyName": "frmTransferActivitiesDirectDebits"
+            },
+            "frmTransferActivitiesRecurring": {
+                "Controller": "MoneyMovementUIModule/frmTransferActivitiesRecurringController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmTransferActivitiesRecurring",
+                "friendlyName": "frmTransferActivitiesRecurring"
+            },
+            "frmTransferActivitiesTransfers": {
+                "Controller": "MoneyMovementUIModule/frmTransferActivitiesTransfersController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmTransferActivitiesTransfers",
+                "friendlyName": "frmTransferActivitiesTransfers"
+            },
+            "frmTransferAmount": {
+                "Controller": "MoneyMovementUIModule/frmTransferAmountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmTransferAmount",
+                "friendlyName": "frmTransferAmount"
+            },
+            "frmTransferDashboard": {
+                "Controller": "MoneyMovementUIModule/frmTransferDashboardController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmTransferDashboard",
+                "friendlyName": "frmTransferDashboard"
+            },
+            "frmTransferToAccount": {
+                "Controller": "MoneyMovementUIModule/frmTransferToAccountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmTransferToAccount",
+                "friendlyName": "frmTransferToAccount"
+            },
+            "frmTransfersDetails": {
+                "Controller": "MoneyMovementUIModule/frmTransfersDetailsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmTransfersDetails",
+                "friendlyName": "frmTransfersDetails"
+            },
+            "frmMPesa": {
+                "Controller": "MoneyMovementUIModule/frmMPesaController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "MoneyMovementUIModule/frmMPesa",
+                "friendlyName": "frmMPesa"
+            }
+        }
+    },
+    "ModuleName": "MoneyMovementUIModule",
+    "ModuleType": "UIModule",
+    "PresentationControllerConfig": {
+        "Default": {
+            "PresentationControllerClass": "MoneyMovementUIModule/PresentationControllers/PresentationController",
+            "PresentationExtensions": []
+        },
+        "Mobile": {
+            "PresentationControllerClass": "MoneyMovementUIModule/PresentationControllers/PresentationController_Mobile",
+            "PresentationExtensions": []
+        }
+    }
+}

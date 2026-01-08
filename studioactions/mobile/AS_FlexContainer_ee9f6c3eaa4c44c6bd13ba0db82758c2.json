@@ -1,0 +1,16 @@
+{
+    "AS_FlexContainer_ee9f6c3eaa4c44c6bd13ba0db82758c2": {
+        "id": "AS_FlexContainer_ee9f6c3eaa4c44c6bd13ba0db82758c2",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_f0ad185c40c84a8198cbcd66e3179525",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"Other Bank\", kony.i18n.getLocalizedString(\"cs.apollo.SendToOtherBank\"));"
+        }]
+    }
+}

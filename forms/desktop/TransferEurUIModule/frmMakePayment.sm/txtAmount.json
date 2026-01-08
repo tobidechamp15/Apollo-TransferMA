@@ -1,0 +1,83 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizTextBox2",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "40dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "34%"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_padding_": [
+        2,
+        0,
+        0,
+        0
+    ],
+    "_placeholder_": "0.00",
+    "_skin_": "s799a74a824d4905a1e3afce7059c4ab",
+    "_text_": "",
+    "_top_": {
+        "type": "string",
+        "value": "30dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "32%"
+    },
+    "accessibilityconfig": {
+        "a11yLabel": "Optional",
+        "a11yLabeli18n": "i18n.StopPayments.Optional"
+    },
+    "autocapitalize": "none",
+    "autocomplete": false,
+    "autocorrect": false,
+    "autofilter": false,
+    "canUpdateUI": true,
+    "containerheight": "",
+    "containerheightmode": 1,
+    "containerweight": 100,
+    "contentalignment": 4,
+    "focusskin": "s2faf9c2766d4142ab33d0bf97445ae0",
+    "id": "txtAmount",
+    "info": null,
+    "isvisible": true,
+    "keyboardtype": "A",
+    "kuid": "e37787b72ba14918b5a2c0b3fc253be6",
+    "maxtextlength": 150,
+    "mode": "A",
+    "name": "kony.ui.TextBox2",
+    "parent": "flxContainer4",
+    "pf": "frmMakePayment",
+    "responsiveData": {
+        "b1": {},
+        "b2": {},
+        "b3": {
+            "left": {
+                "type": "string",
+                "value": "2%"
+            },
+            "top": {
+                "type": "string",
+                "value": "10dp"
+            },
+            "width": {
+                "type": "string",
+                "value": "96%"
+            }
+        },
+        "b4": {}
+    },
+    "securetextentry": false,
+    "textinputmode": "A",
+    "viewtype": "default",
+    "wType": "TextField",
+    "zindex": 1
+}

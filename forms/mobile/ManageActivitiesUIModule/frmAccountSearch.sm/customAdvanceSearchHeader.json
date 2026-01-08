@@ -1,0 +1,244 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s966eaf1ea1441148b4828270a782f8b",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "btnLeft": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cd5744654edf4621ba9f1f4fd174d2f4",
+                "srcKUID": "i16cb1535a694b8a8baaf0d4ed9c978f",
+                "wType": "Button"
+            }
+        },
+        "btnRight": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j561b8b976404fbab3fbae393da3e3d9",
+                "srcKUID": "a3489fdb3ce64a0492953e0f5806f19d",
+                "wType": "Button"
+            }
+        },
+        "btnSearchReset": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "fd8292420a3747cab26d046ce4363840",
+                "srcKUID": "e463c5a6be554220a4fe591663dd9a8f",
+                "wType": "Button"
+            },
+            "i18n_text": "konybb.i18n.selectAll",
+            "text": "Select All",
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "70dp"
+                }
+            }
+        },
+        "customAdvanceSearchHeader": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "e19c35e9c14f4fa09b85b049f0c32cff",
+                "srcKUID": "e8f461b38c9c49508d59f817ca835d66",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "bottom": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "centerY": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "height": {
+                "Default": {
+                    "type": "string",
+                    "value": "100%"
+                }
+            },
+            "isVisible": true,
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "maxHeight": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "maxWidth": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "minHeight": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "minWidth": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "right": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "100%"
+                }
+            }
+        },
+        "flxBack": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "iac9faadecce4e6ba29d363010f264c1",
+                "srcKUID": "g7ad04b4dceb4427afd01ce3f771fc36",
+                "wType": "FlexContainer"
+            },
+            "isVisible": true
+        },
+        "flxHeader": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cacc82e6408941e8aa6fcf15da5a4874",
+                "srcKUID": "i6b4741205f549efa851ca02b1da1da7",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxHeaderShadow": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d0997ae91c114b0a85e652b858304d72",
+                "srcKUID": "d28c03fd89884fe3ad80390a89555cf9",
+                "wType": "FlexContainer"
+            },
+            "isVisible": false
+        },
+        "flxSearch": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "gd819e7c51b4454992080239515a21bf",
+                "srcKUID": "c8a91d95d73e40c498c94e3eb8cafb50",
+                "wType": "FlexContainer"
+            },
+            "isVisible": true
+        },
+        "imgBack": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j39a028e625349689476453c5cac3b43",
+                "srcKUID": "d0176a8b0ed44422a8d23a26c4e2dcf7",
+                "wType": "Image"
+            },
+            "src": "backbutton.png"
+        },
+        "imgSearch": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b0d87f03a1d443ffb414c10022042682",
+                "srcKUID": "jb30d24160664b348417007a102ce384",
+                "wType": "Image"
+            },
+            "src": "searchicon.png"
+        },
+        "lblLocateUs": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e1518c233a514e5fa4ae586b07c5b2dc",
+                "srcKUID": "j19c964bc8bf4558aaef011e33fe010e",
+                "wType": "Label"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "i18n_text": "kony.mb.CM.selectAccount",
+            "text": "Select Account"
+        }
+    },
+    "enablescrolling": true,
+    "id": "customAdvanceSearchHeader",
+    "info": null,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "e19c35e9c14f4fa09b85b049f0c32cff",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxHeader",
+    "pf": "frmAccountSearch",
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "e8f461b38c9c49508d59f817ca835d66",
+    "wType": "UserWidgetInstance"
+}

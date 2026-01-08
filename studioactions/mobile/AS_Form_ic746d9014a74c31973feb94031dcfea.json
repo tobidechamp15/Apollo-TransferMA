@@ -1,0 +1,22 @@
+{
+    "AS_Form_ic746d9014a74c31973feb94031dcfea": {
+        "id": "AS_Form_ic746d9014a74c31973feb94031dcfea",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "CopyfrmTransferToAccount",
+            "type": "forms",
+            "platform": null,
+            "KUID": "c5ad1159988e4562a777472238a5728c"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_postShow_h3f2a20628664595984a812564d92bcc",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.formPostshow();"
+        }]
+    }
+}

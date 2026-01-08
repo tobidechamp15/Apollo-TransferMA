@@ -1,0 +1,121 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_right_": {
+        "type": "number",
+        "value": ""
+    },
+    "_skin_": "sdba68ff5e4a45afada34e783486bb0e",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "allboxes": [],
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "children": [
+        "flxErrorMessage",
+        "flxFromAccountField",
+        "flxToAccountField",
+        "flxPayeeVerify",
+        "flxPayeeNote",
+        "flxAccountNumberField",
+        "flxPayeeBicField",
+        "flxPayeeField",
+        "flxAmountField",
+        "flxPaymentAmountTypeField",
+        "flxFXRateField",
+        "flxPaymentMethodField",
+        "flxFrequencyField",
+        "flxDateField",
+        "flxFeesPaidByField",
+        "flxIntermediaryBicAndE2ERefField",
+        "flxNotesField",
+        "flxPayeeAddressField",
+        "flxPayeeIdentification",
+        "flxExtendedPartyDetails",
+        "flxRemittanceInformation",
+        "flxDocumentField"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxContent",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "e8f5dbbf903048c0ad00d9bd39b7798a",
+    "layouttype": 4,
+    "name": "kony.ui.FlexContainer",
+    "parent": "flxFields",
+    "pf": "userwidgetmodel",
+    "responsiveData": {
+        "b1": {
+            "left": {
+                "type": "string",
+                "value": "2.20%"
+            },
+            "width": {
+                "type": "string",
+                "value": "95.60%"
+            }
+        },
+        "b2": {
+            "left": {
+                "type": "string",
+                "value": "2.20%"
+            },
+            "width": {
+                "type": "string",
+                "value": "95.60%"
+            }
+        },
+        "b3": {
+            "left": {
+                "type": "string",
+                "value": "3.13%"
+            },
+            "right": {
+                "type": "string",
+                "value": "3.13%"
+            },
+            "width": {
+                "type": "string",
+                "value": "93.74%"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1,
+    "zindex": 2
+}

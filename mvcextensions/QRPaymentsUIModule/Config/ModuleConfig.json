@@ -1,0 +1,88 @@
+{
+    "Forms": {
+        "mobile": {
+            "frmQRAcknowledgement": {
+                "Controller": "QRPaymentsUIModule/frmQRAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "QRPaymentsUIModule/frmQRAcknowledgement",
+                "friendlyName": "frmQRAcknowledgement"
+            },
+            "frmQRActivation": {
+                "Controller": "QRPaymentsUIModule/frmQRActivationController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "QRPaymentsUIModule/frmQRActivation",
+                "friendlyName": "frmQRActivation"
+            },
+            "frmQRAmount": {
+                "Controller": "QRPaymentsUIModule/frmQRAmountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "QRPaymentsUIModule/frmQRAmount",
+                "friendlyName": "frmQRAmount"
+            },
+            "frmQRFromAccount": {
+                "Controller": "QRPaymentsUIModule/frmQRFromAccountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "QRPaymentsUIModule/frmQRFromAccount",
+                "friendlyName": "frmQRFromAccount"
+            },
+            "frmQRPaymentsLanding": {
+                "Controller": "QRPaymentsUIModule/frmQRPaymentsLandingController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "QRPaymentsUIModule/frmQRPaymentsLanding",
+                "friendlyName": "frmQRPaymentsLanding"
+            },
+            "frmQRScan": {
+                "Controller": "QRPaymentsUIModule/frmQRScanController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "QRPaymentsUIModule/frmQRScan",
+                "friendlyName": "frmQRScan"
+            },
+            "frmQRTAndC": {
+                "Controller": "QRPaymentsUIModule/frmQRTAndCController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "QRPaymentsUIModule/frmQRTAndC",
+                "friendlyName": "frmQRTAndC"
+            },
+            "frmQRTnC": {
+                "Controller": "QRPaymentsUIModule/frmQRTnCController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "QRPaymentsUIModule/frmQRTnC",
+                "friendlyName": "frmQRTnC"
+            },
+            "frmQRVerify": {
+                "Controller": "QRPaymentsUIModule/frmQRVerifyController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "QRPaymentsUIModule/frmQRVerify",
+                "friendlyName": "frmQRVerify"
+            },
+            "frmScanQRCode": {
+                "Controller": "QRPaymentsUIModule/frmScanQRCodeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "QRPaymentsUIModule/frmScanQRCode",
+                "friendlyName": "frmScanQRCode"
+            }
+        }
+    },
+    "ModuleName": "QRPaymentsUIModule",
+    "ModuleType": "UIModule",
+    "PresentationControllerConfig": {
+        "Default": {
+            "PresentationControllerClass": "QRPaymentsUIModule/PresentationControllers/PresentationController",
+            "PresentationExtensions": []
+        },
+        "Mobile": {
+            "PresentationControllerClass": "QRPaymentsUIModule/PresentationControllers/PresentationController_Mobile",
+            "PresentationExtensions": []
+        }
+    }
+}

@@ -1,0 +1,229 @@
+{
+    "Forms": {
+        "desktop": {
+            "frmAck": {
+                "Controller": "TransferFastUIModule/frmAckController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmAck",
+                "friendlyName": "frmAck"
+            },
+            "frmConfirmTransfer": {
+                "Controller": "TransferFastUIModule/frmConfirmTransferController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmConfirmTransfer",
+                "friendlyName": "frmConfirmTransfer"
+            },
+            "frmDirectDebits": {
+                "Controller": "TransferFastUIModule/frmDirectDebitsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmDirectDebits",
+                "friendlyName": "frmDirectDebits"
+            },
+            "frmFastActiveAck": {
+                "Controller": "TransferFastUIModule/frmFastActiveAckController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastActiveAck",
+                "friendlyName": "frmFastActiveAck"
+            },
+            "frmFastActiveRecipient": {
+                "Controller": "TransferFastUIModule/frmFastActiveRecipientController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastActiveRecipient",
+                "friendlyName": "frmFastActiveRecipient"
+            },
+            "frmFastActiveServices": {
+                "Controller": "TransferFastUIModule/frmFastActiveServicesController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastActiveServices",
+                "friendlyName": "frmFastActiveServices"
+            },
+            "frmFastAddDBXAccount": {
+                "Controller": "TransferFastUIModule/frmFastAddDBXAccountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddDBXAccount",
+                "friendlyName": "frmFastAddDBXAccount"
+            },
+            "frmFastAddDBXAccountAcknowledgement": {
+                "Controller": "TransferFastUIModule/frmFastAddDBXAccountAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddDBXAccountAcknowledgement",
+                "friendlyName": "frmFastAddDBXAccountAcknowledgement"
+            },
+            "frmFastAddDBXAccountConfirm": {
+                "Controller": "TransferFastUIModule/frmFastAddDBXAccountConfirmController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddDBXAccountConfirm",
+                "friendlyName": "frmFastAddDBXAccountConfirm"
+            },
+            "frmFastAddDBXLinkRecipient": {
+                "Controller": "TransferFastUIModule/frmFastAddDBXLinkRecipientController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddDBXLinkRecipient"
+            },
+            "frmFastAddExternalAccount": {
+                "Controller": "TransferFastUIModule/frmFastAddExternalAccountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddExternalAccount",
+                "friendlyName": "frmFastAddExternalAccount"
+            },
+            "frmFastAddExternalAccountAcknowledgement": {
+                "Controller": "TransferFastUIModule/frmFastAddExternalAccountAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddExternalAccountAcknowledgement",
+                "friendlyName": "frmFastAddExternalAccountAcknowledgement"
+            },
+            "frmFastAddExternalAccountConfirm": {
+                "Controller": "TransferFastUIModule/frmFastAddExternalAccountConfirmController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddExternalAccountConfirm",
+                "friendlyName": "frmFastAddExternalAccountConfirm"
+            },
+            "frmFastAddInternationalAccount": {
+                "Controller": "TransferFastUIModule/frmFastAddInternationalAccountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddInternationalAccount",
+                "friendlyName": "frmFastAddInternationalAccount"
+            },
+            "frmFastAddInternationalAccountAcknowledgement": {
+                "Controller": "TransferFastUIModule/frmFastAddInternationalAccountAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddInternationalAccountAcknowledgement",
+                "friendlyName": "frmFastAddInternationalAccountAcknowledgement"
+            },
+            "frmFastAddInternationalAccountConfirm": {
+                "Controller": "TransferFastUIModule/frmFastAddInternationalAccountConfirmController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddInternationalAccountConfirm",
+                "friendlyName": "frmFastAddInternationalAccountConfirm"
+            },
+            "frmFastAddRecipient": {
+                "Controller": "TransferFastUIModule/frmFastAddRecipientController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddRecipient",
+                "friendlyName": "frmFastAddRecipient"
+            },
+            "frmFastAddRecipientAcknowledgement": {
+                "Controller": "TransferFastUIModule/frmFastAddRecipientAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddRecipientAcknowledgement",
+                "friendlyName": "frmFastAddRecipientAcknowledgement"
+            },
+            "frmFastAddRecipientConfirm": {
+                "Controller": "TransferFastUIModule/frmFastAddRecipientConfirmController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastAddRecipientConfirm",
+                "friendlyName": "frmFastAddRecipientConfirm"
+            },
+            "frmFastDeActiveRecipient": {
+                "Controller": "TransferFastUIModule/frmFastDeActiveRecipientController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastDeActiveRecipient",
+                "friendlyName": "frmFastDeActiveRecipient"
+            },
+            "frmFastDeActiveRecipienttAcknowledgement": {
+                "Controller": "TransferFastUIModule/frmFastDeActiveRecipienttAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastDeActiveRecipienttAcknowledgement",
+                "friendlyName": "frmFastDeActiveRecipienttAcknowledgement"
+            },
+            "frmFastManagePayee": {
+                "Controller": "TransferFastUIModule/frmFastManagePayeeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastManagePayee",
+                "friendlyName": "frmFastManagePayee"
+            },
+            "frmFastP2P": {
+                "Controller": "TransferFastUIModule/frmFastP2PController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastP2P",
+                "friendlyName": "frmFastP2P"
+            },
+            "frmFastRecipientGateWay": {
+                "Controller": "TransferFastUIModule/frmFastRecipientGateWayController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastRecipientGateWay",
+                "friendlyName": "frmFastRecipientGateWay"
+            },
+            "frmFastTransfers": {
+                "Controller": "TransferFastUIModule/frmFastTransfersController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastTransfers",
+                "friendlyName": "frmFastTransfers"
+            },
+            "frmFastVerifyAccount": {
+                "Controller": "TransferFastUIModule/frmFastVerifyAccountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastVerifyAccount"
+            },
+            "frmFastViewActivity": {
+                "Controller": "TransferFastUIModule/frmFastViewActivityController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmFastViewActivity",
+                "friendlyName": "frmFastViewActivity"
+            },
+            "frmP2PSettings": {
+                "Controller": "TransferFastUIModule/frmP2PSettingsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmP2PSettings",
+                "friendlyName": "frmP2PSettings"
+            },
+            "frmPastPaymentsNew": {
+                "Controller": "TransferFastUIModule/frmPastPaymentsNewController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmPastPaymentsNew",
+                "friendlyName": "frmPastPaymentsNew"
+            },
+            "frmReview": {
+                "Controller": "TransferFastUIModule/frmReviewController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmReview",
+                "friendlyName": "frmReview"
+            },
+            "frmScheduledPaymentsNew": {
+                "Controller": "TransferFastUIModule/frmScheduledPaymentsNewController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferFastUIModule/frmScheduledPaymentsNew",
+                "friendlyName": "frmScheduledPaymentsNew"
+            }
+        }
+    },
+    "ModuleName": "TransferFastUIModule",
+    "ModuleType": "UIModule",
+    "PresentationControllerConfig": {
+        "Default": {
+            "PresentationControllerClass": "TransferFastUIModule/PresentationControllers/PresentationController",
+            "PresentationExtensions": []
+        }
+    }
+}

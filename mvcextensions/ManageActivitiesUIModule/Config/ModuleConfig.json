@@ -1,0 +1,139 @@
+{
+    "Forms": {
+        "desktop": {
+            "frmDirectDebitsEur": {
+                "Controller": "ManageActivitiesUIModule/frmDirectDebitsEurController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmDirectDebitsEur"
+            },
+            "frmManageBeneficiaries": {
+                "Controller": "ManageActivitiesUIModule/frmManageBeneficiariesController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmManageBeneficiaries"
+            },
+            "frmPastPaymentsEurNew": {
+                "Controller": "ManageActivitiesUIModule/frmPastPaymentsEurNewController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmPastPaymentsEurNew"
+            },
+            "frmScheduledPaymentsEurNew": {
+                "Controller": "ManageActivitiesUIModule/ffrmScheduledPaymentsEurNewController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmScheduledPaymentsEurNew"
+            }
+        },
+        "mobile": {
+            "frmAccountSearch": {
+                "Controller": "ManageActivitiesUIModule/frmAccountSearchController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmAccountSearch",
+                "friendlyName": "frmAccountSearch"
+            },
+            "frmAttachments": {
+                "Controller": "ManageActivitiesUIModule/frmAttachmentsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmAttachments",
+                "friendlyName": "frmAttachments"
+            },
+            "frmBeneficiaryCustomerSearch": {
+                "Controller": "ManageActivitiesUIModule/frmBeneficiaryCustomerSearchController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmBeneficiaryCustomerSearch",
+                "friendlyName": "frmBeneficiaryCustomerSearch"
+            },
+            "frmBeneficiaryDetailsEurope": {
+                "Controller": "ManageActivitiesUIModule/frmBeneficiaryDetailsEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmBeneficiaryDetailsEurope",
+                "friendlyName": "frmBeneficiaryDetailsEurope"
+            },
+            "frmContracts": {
+                "Controller": "ManageActivitiesUIModule/frmContractsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmContracts",
+                "friendlyName": "frmBillPayContracts"
+            },
+            "frmDirectDebitsDetailsEurope": {
+                "Controller": "ManageActivitiesUIModule/frmDirectDebitsDetailsEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmDirectDebitsDetailsEurope"
+            },
+            "frmEuropeAcknowledgement": {
+                "Controller": "ManageActivitiesUIModule/frmEuropeAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmEuropeAcknowledgement",
+                "friendlyName": "frmEuropeAcknowledgement"
+            },
+            "frmEuropeManageBeneficiaries": {
+                "Controller": "ManageActivitiesUIModule/frmEuropeManageBeneficiariesController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmEuropeManageBeneficiaries",
+                "friendlyName": "frmEuropeManageBeneficiaries"
+            },
+            "frmRecurringDetailsEurope": {
+                "Controller": "ManageActivitiesUIModule/frmRecurringDetailsEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmRecurringDetailsEurope"
+            },
+            "frmTransferActivitiesDirectDebitsEurope": {
+                "Controller": "ManageActivitiesUIModule/frmTransferActivitiesDirectDebitsEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmTransferActivitiesDirectDebitsEurope",
+                "friendlyName": "frmTransferActivitiesDirectDebitsEurope"
+            },
+            "frmTransferActivitiesRecurringEurope": {
+                "Controller": "ManageActivitiesUIModule/frmTransferActivitiesRecurringEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmTransferActivitiesRecurringEurope",
+                "friendlyName": "frmTransferActivitiesRecurringEurope"
+            },
+            "frmTransferActivitiesTransfersEurope": {
+                "Controller": "ManageActivitiesUIModule/frmTransferActivitiesTransfersEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmTransferActivitiesTransfersEurope",
+                "friendlyName": "frmTransferActivitiesTransfersEurope"
+            },
+            "frmTransfersAdvanceSearch": {
+                "Controller": "ManageActivitiesUIModule/frmTransfersAdvanceSearchController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmTransfersAdvanceSearch",
+                "friendlyName": "frmTransfersAdvanceSearch"
+            },
+            "frmTransfersDetailsEurope": {
+                "Controller": "ManageActivitiesUIModule/frmTransfersDetailsEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "ManageActivitiesUIModule/frmTransfersDetailsEurope"
+            }
+        }
+    },
+    "ModuleName": "ManageActivitiesUIModule",
+    "ModuleType": "UIModule",
+    "PresentationControllerConfig": {
+        "Default": {
+            "PresentationControllerClass": "ManageActivitiesUIModule/PresentationControllers/PresentationController",
+            "PresentationExtensions": []
+        },
+        "Mobile": {
+            "PresentationControllerClass": "ManageActivitiesUIModule/PresentationControllers/PresentationController_Mobile",
+            "PresentationExtensions": []
+        }
+    }
+}

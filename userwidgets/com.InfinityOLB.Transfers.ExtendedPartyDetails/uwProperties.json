@@ -1,0 +1,127 @@
+{
+    "classname": "ExtendedPartyDetails",
+    "definitions": {
+        "apis": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "cca076119aba449db203bddf6de5a20f",
+                    "paramList": [
+                        {
+                            "name": "context"
+                        }
+                    ],
+                    "propertyKey": "setContext",
+                    "pw": {
+                        "displayName": "setContext",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "a0739fdc338d453787d193632e79a56b",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ac1e4e143c224349888e1eab7e4e6739",
+                    "paramList": [],
+                    "propertyKey": "getData",
+                    "pw": {
+                        "displayName": "getData",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "a0739fdc338d453787d193632e79a56b",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "events": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "g609dce1614f44429f026cd5f7a099c5",
+                    "paramList": [
+                        {
+                            "name": "isValid"
+                        }
+                    ],
+                    "propertyIndex": 1,
+                    "propertyKey": "validateCallback",
+                    "pw": {
+                        "displayName": "validateCallback",
+                        "toolTip": "validateCallback",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "a0739fdc338d453787d193632e79a56b",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "a509e0d8bc81436295ab3b40fcdcc775",
+                    "paramList": [],
+                    "propertyIndex": 2,
+                    "propertyKey": "subscribeToTouchEnd",
+                    "pw": {
+                        "displayName": "subscribeToTouchEnd",
+                        "toolTip": "subscribeInfoPopup",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "a0739fdc338d453787d193632e79a56b",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "fe9e5f2ea3594c79bc877c363cbe2eff",
+                    "paramList": [],
+                    "propertyIndex": 3,
+                    "propertyKey": "updateTouchEndSubscriber",
+                    "pw": {
+                        "displayName": "updateTouchEndSubscriber",
+                        "toolTip": "updateInfoPopup",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "a0739fdc338d453787d193632e79a56b",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "groups": {
+            "apis": [
+                "General"
+            ],
+            "events": [],
+            "properties": [],
+            "widgets": []
+        },
+        "properties": {
+            "custom": [
+                {
+                    "access": "Read",
+                    "defaultValue": true,
+                    "group": "General",
+                    "kuid": "e38e887d094c40b2b176e0275ed5cb88",
+                    "originalPropertyKey": "isValid",
+                    "orignalPropertyType": "custom",
+                    "propertyIndex": 1,
+                    "propertyKey": "isValid",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "isValid",
+                        "toolTip": "is valid",
+                        "uiRepresentation": "Label-Radiobuttongroup"
+                    },
+                    "srcWgtKUID": "a0739fdc338d453787d193632e79a56b",
+                    "type": "boolean",
+                    "value": "true/false"
+                }
+            ],
+            "passthrough": []
+        },
+        "widgets": {
+            "expose": [],
+            "passthrough": []
+        }
+    },
+    "namespace": "com.InfinityOLB.Transfers",
+    "version": "1.0.0"
+}

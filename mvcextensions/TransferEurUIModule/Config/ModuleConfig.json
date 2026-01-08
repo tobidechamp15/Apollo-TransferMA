@@ -1,0 +1,56 @@
+{
+    "Forms": {
+        "desktop": {
+            "frmAcknowledgementEuro": {
+                "Controller": "TransferEurUIModule/frmAcknowledgementEuroController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEurUIModule/frmAcknowledgementEuro",
+                "friendlyName": "frmAcknowledgementEuro"
+            },
+            "frmAddBeneficiaryAcknowledgementEuro": {
+                "Controller": "TransferEurUIModule/frmAddBeneficiaryAcknowledgementEuroController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEurUIModule/frmAddBeneficiaryAcknowledgementEuro",
+                "friendlyName": "frmAddBeneficiaryAcknowledgementEuro"
+            },
+            "frmAddBeneficiaryConfirmEuro": {
+                "Controller": "TransferEurUIModule/frmAddBeneficiaryConfirmEuroController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEurUIModule/frmAddBeneficiaryConfirmEuro",
+                "friendlyName": "frmAddBeneficiaryConfirmEuro"
+            },
+            "frmAddBeneficiaryEuro": {
+                "Controller": "TransferEurUIModule/frmAddBeneficiaryEuroController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEurUIModule/frmAddBeneficiaryEuro",
+                "friendlyName": "frmAddBeneficiaryEuro"
+            },
+            "frmConfirmEuro": {
+                "Controller": "TransferEurUIModule/frmConfirmEuroController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEurUIModule/frmConfirmEuro",
+                "friendlyName": "frmConfirmEuro"
+            },
+            "frmMakePayment": {
+                "Controller": "TransferEurUIModule/frmMakePaymentController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEurUIModule/frmMakePayment",
+                "friendlyName": "frmMakePayment"
+            }
+        }
+    },
+    "ModuleName": "TransferEurUIModule",
+    "ModuleType": "UIModule",
+    "PresentationControllerConfig": {
+        "Default": {
+            "PresentationControllerClass": "TransferEurUIModule/PresentationControllers/PresentationController",
+            "PresentationExtensions": []
+        }
+    }
+}

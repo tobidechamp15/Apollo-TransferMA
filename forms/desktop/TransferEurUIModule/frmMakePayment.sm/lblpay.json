@@ -1,0 +1,111 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizLabel",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "34%"
+    },
+    "_margin_": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_right_": {
+        "type": "number",
+        "value": ""
+    },
+    "_skin_": "s4adb862a1d741eaafba2145d8c99843",
+    "_text_": "",
+    "_top_": {
+        "type": "string",
+        "value": "40dp"
+    },
+    "_width_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_wrapping_": 2,
+    "accessibilityconfig": {
+        "a11yLabel": "How would you like to pay?",
+        "tagName": "span",
+        "a11yLabeli18n": "i18n.payments.payLike"
+    },
+    "android": {
+        "textStyle": {
+            "letterSpacing": 0,
+            "strikeThrough": false
+        }
+    },
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "contentalignment": 4,
+    "id": "lblpay",
+    "info": null,
+    "ipad": {
+        "psp": {
+            "wrapping": 2
+        }
+    },
+    "iphone": {
+        "psp": {
+            "wrapping": 2
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": false,
+    "kuid": "b7fbafa5f45f4296825542bca615a524",
+    "name": "kony.ui.Label",
+    "parent": "flxContainer5",
+    "pf": "frmMakePayment",
+    "responsiveData": {
+        "b1": {
+            "top": {
+                "type": "string",
+                "value": "2dp"
+            }
+        },
+        "b3": {
+            "left": {
+                "type": "string",
+                "value": "2%"
+            },
+            "right": {
+                "type": "string",
+                "value": ""
+            },
+            "top": {
+                "type": "string",
+                "value": "10dp"
+            }
+        },
+        "b4": {
+            "top": {
+                "type": "string",
+                "value": "2dp"
+            }
+        },
+        "b5": {
+            "top": {
+                "type": "string",
+                "value": "2dp"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "texti18n": "i18n.payments.payLike",
+    "tooltip": "",
+    "wType": "Label",
+    "zindex": 1
+}

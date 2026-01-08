@@ -1,0 +1,82 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizTextArea2",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "50dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        2,
+        2,
+        2,
+        2
+    ],
+    "_padding_": [
+        2,
+        1,
+        2,
+        1
+    ],
+    "_placeholder_": "Enter notes",
+    "_skin_": "s444682985854d569efea86821e78dd3",
+    "_text_": "",
+    "_top_": {
+        "type": "string",
+        "value": "5dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "autocapitalize": "none",
+    "autocomplete": false,
+    "autocorrect": false,
+    "autofilter": false,
+    "canUpdateUI": true,
+    "closebuttontext": "",
+    "containerheight": "",
+    "containerheightmode": 1,
+    "containerweight": 100,
+    "contentalignment": 1,
+    "desktopweb": {
+        "psp": {}
+    },
+    "focusskin": "s3c1060fb6f5423baee9ad725ec8fdab",
+    "id": "txtNotes",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "keyboardstyle": "A",
+    "keyboardtype": "A",
+    "kuid": "hf0fc521311c4fdcbe65b26d5597ba8a",
+    "mode": "A",
+    "name": "kony.ui.TextArea2",
+    "numberofvisiblelines": 3,
+    "parent": "flxNotesValue",
+    "pf": "userwidgetmodel",
+    "placeholderskin": "s8ac5e1722644d2eabfd74ed4ebe1728",
+    "responsiveData": {
+        "b3": {
+            "desktopweb": {
+                "psp": {
+                    "placeholderSkin": "s02773fda0864522a50f8bedeecb3902"
+                }
+            },
+            "skin": "s256c4e8e21e4f1981f0bf04d7d62041"
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "securetextentry": false,
+    "showoprogressindicator": false,
+    "showprogressindicator": false,
+    "textinputmode": "A",
+    "tooltip": "",
+    "viewtype": "default",
+    "wType": "TextArea",
+    "zindex": 1
+}

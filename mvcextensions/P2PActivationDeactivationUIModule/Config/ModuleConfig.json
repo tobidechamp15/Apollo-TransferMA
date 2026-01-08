@@ -1,0 +1,57 @@
+{
+    "Forms": {
+        "desktop": {
+            "frmAcknowledgement": {
+                "Controller": "P2PActivationDeactivationUIModule/frmAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "P2PActivationDeactivationUIModule/frmAcknowledgement",
+                "friendlyName": "frmAcknowledgement"
+            },
+            "frmActivateP2P": {
+                "Controller": "P2PActivationDeactivationUIModule/frmActivateP2PController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "P2PActivationDeactivationUIModule/frmActivateP2P",
+                "friendlyName": "frmActivateP2P"
+            },
+            "frmDeactivateAcknowledgement": {
+                "Controller": "P2PActivationDeactivationUIModule/frmDeactivateAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "P2PActivationDeactivationUIModule/frmDeactivateAcknowledgement",
+                "friendlyName": "frmDeactivateAcknowledgement"
+            }
+        },
+        "mobile": {
+            "frmP2PActivation": {
+                "Controller": "P2PActivationDeactivationUIModule/frmP2PActivationController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "P2PActivationDeactivationUIModule/frmP2PActivation",
+                "friendlyName": "frmP2PActivation"
+            },
+            "frmP2PActivationAcknowledgement": {
+                "Controller": "P2PActivationDeactivationUIModule/frmP2PActivationAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "P2PActivationDeactivationUIModule/frmP2PActivationAcknowledgement",
+                "friendlyName": "frmP2PActivationAcknowledgement"
+            },
+            "frmP2PDeactivationAcknowledgement": {
+                "Controller": "P2PActivationDeactivationUIModule/frmP2PDeactivationAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "P2PActivationDeactivationUIModule/frmP2PDeactivationAcknowledgement"
+            }
+        }
+    },
+    "ModuleName": "P2PActivationDeactivationUIModule",
+    "ModuleType": "UIModule",
+    "PresentationControllerConfig": {
+        "Default": {
+            "PresentationControllerClass": "P2PActivationDeactivationUIModule/PresentationControllers/PresentationController",
+            "PresentationExtensions": []
+        }
+    }
+}

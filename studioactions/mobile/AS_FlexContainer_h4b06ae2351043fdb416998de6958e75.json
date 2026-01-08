@@ -1,0 +1,16 @@
+{
+    "AS_FlexContainer_h4b06ae2351043fdb416998de6958e75": {
+        "id": "AS_FlexContainer_h4b06ae2351043fdb416998de6958e75",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_id7f3b9da38348e0b75256d759c49e60",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"ATM Withdrawal\", kony.i18n.getLocalizedString(\"cs.apollo.ATMWithdrawal\"));"
+        }]
+    }
+}

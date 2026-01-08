@@ -1,0 +1,23 @@
+{
+    "AS_FlexContainer_f9bdd8dcad424c52bbab6e7a367282da": {
+        "id": "AS_FlexContainer_f9bdd8dcad424c52bbab6e7a367282da",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmTransferDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "d8f8e12cb4ae4e8ba884a70f950a999a"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_c78b100afdac4f52afa06c01d8cef8fc",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"Awach\", kony.i18n.getLocalizedString(\"cs.apollo.SendToAwach\"));",
+            "parentId": null
+        }]
+    }
+}

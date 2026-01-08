@@ -1,0 +1,22 @@
+{
+    "AS_FlexContainer_e9f42fd5e28643ee946baa5b5e85174e": {
+        "id": "AS_FlexContainer_e9f42fd5e28643ee946baa5b5e85174e",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "CopyfrmTransferDashboard",
+            "type": "forms",
+            "platform": null,
+            "KUID": "ffb959a3e4974bcdae6dadc1def505ee"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_ba8c5f2b8886482cbcf304e3e44e7e2d",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"MPesa Trust\", kony.i18n.getLocalizedString(\"cs.apollo.SendToMPesaTrust\"));"
+        }]
+    }
+}

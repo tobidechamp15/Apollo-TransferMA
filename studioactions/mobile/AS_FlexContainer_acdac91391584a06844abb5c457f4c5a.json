@@ -1,0 +1,22 @@
+{
+    "AS_FlexContainer_acdac91391584a06844abb5c457f4c5a": {
+        "id": "AS_FlexContainer_acdac91391584a06844abb5c457f4c5a",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "CopyfrmTransferDashboard",
+            "type": "forms",
+            "platform": null,
+            "KUID": "ffb959a3e4974bcdae6dadc1def505ee"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_g37b3a413e8f48f1be9a0ffaefd2b6e3",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"Awach\", kony.i18n.getLocalizedString(\"cs.apollo.SendToAwach\"));"
+        }]
+    }
+}

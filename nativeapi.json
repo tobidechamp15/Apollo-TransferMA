@@ -1,0 +1,145 @@
+{
+    "NativeFunctionAPI": {
+        "iOS": {
+            "14.3": {},
+            "14.0": {
+                "UIKit-iOS-14.0": {
+                    "apiKey": "UIKit-iOS-14.0",
+                    "title": "UIKit",
+                    "platform": "iOS",
+                    "os": "14.0",
+                    "checksum": "98c010e888fd0a08624c9de81b8eb9c9a8c55a49",
+                    "filename": "UIKit-iOS-14.0.zip",
+                    "isDefault": false,
+                    "nfiversion": "3.0",
+                    "enable": true
+                },
+                "KonympSocialShare-iOS-14.0": {
+                    "title": "KonympSocialShare",
+                    "platform": "iOS",
+                    "os": "14.0",
+                    "isDefault": false,
+                    "filename": "KonympSocialShare-iOS-14.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                },
+                "Lottie-iOS-14.0": {
+                    "title": "Lottie",
+                    "platform": "iOS",
+                    "os": "14.0",
+                    "isDefault": false,
+                    "filename": "Lottie-iOS-14.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                }
+            },
+            "17.0": {
+                "KonyBarcodeDetector-iOS-17.0": {
+                    "title": "KonyBarcodeDetector",
+                    "platform": "iOS",
+                    "os": "17.0",
+                    "isDefault": false,
+                    "filename": "KonyBarcodeDetector-iOS-17.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                }
+            },
+            "16.0": {
+                "Kony_FileStorage-iOS-16.0": {
+                    "title": "Kony_FileStorage",
+                    "platform": "iOS",
+                    "os": "16.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_FileStorage-iOS-16.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                },
+                "Kony_SDKCommons-iOS-16.0": {
+                    "title": "Kony_SDKCommons",
+                    "platform": "iOS",
+                    "os": "16.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_SDKCommons-iOS-16.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                },
+                "Kony_SyncV2-iOS-16.0": {
+                    "title": "Kony_SyncV2",
+                    "platform": "iOS",
+                    "os": "16.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_SyncV2-iOS-16.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                }
+            }
+        },
+        "Android": {
+            "4.0": {
+                "konympsocialshare-Android-4.0": {
+                    "title": "konympsocialshare",
+                    "platform": "Android",
+                    "os": "4.0",
+                    "isDefault": false,
+                    "filename": "konympsocialshare-Android-4.0.zip",
+                    "enable": true
+                },
+                "Kony_FileStorage-Android-4.0": {
+                    "title": "Kony_FileStorage",
+                    "platform": "Android",
+                    "os": "4.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_FileStorage-Android-4.0.zip",
+                    "enable": true
+                },
+                "Kony_SDKCommons-Android-4.0": {
+                    "title": "Kony_SDKCommons",
+                    "platform": "Android",
+                    "os": "4.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_SDKCommons-Android-4.0.zip",
+                    "enable": true
+                },
+                "Kony_SyncV2-Android-4.0": {
+                    "title": "Kony_SyncV2",
+                    "platform": "Android",
+                    "os": "4.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_SyncV2-Android-4.0.zip",
+                    "enable": true
+                }
+            },
+            "1.0": {
+                "LottieAnimator-Android-1.0": {
+                    "title": "LottieAnimator",
+                    "platform": "Android",
+                    "os": "1.0",
+                    "isDefault": false,
+                    "filename": "LottieAnimator-Android-1.0.zip",
+                    "enable": true
+                }
+            },
+            "7.1": {
+                "barcodeqrscanner-Android-7.1": {
+                    "title": "barcodeqrscanner",
+                    "platform": "Android",
+                    "os": "7.1",
+                    "isDefault": false,
+                    "filename": "barcodeqrscanner.zip",
+                    "enable": true
+                }
+            }
+        }
+    },
+    "Metadata": {
+        "Version": {
+            "iOS": "3.0"
+        }
+    }
+}

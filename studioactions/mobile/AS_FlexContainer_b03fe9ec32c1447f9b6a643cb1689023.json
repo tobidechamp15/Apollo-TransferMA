@@ -1,0 +1,16 @@
+{
+    "AS_FlexContainer_b03fe9ec32c1447f9b6a643cb1689023": {
+        "id": "AS_FlexContainer_b03fe9ec32c1447f9b6a643cb1689023",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_fb1c8452681f4ce888f909ccdf1190ad",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"Telebirr\", kony.i18n.getLocalizedString(\"cs.apollo.SendToTelebirr\"));"
+        }]
+    }
+}

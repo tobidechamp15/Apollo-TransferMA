@@ -1,0 +1,16 @@
+{
+    "AS_FlexContainer_g30c64515868493c80a99a467ea381bd": {
+        "id": "AS_FlexContainer_g30c64515868493c80a99a467ea381bd",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_d35dcd85e4a7423e8168cf7609367474",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"Within BOA\", kony.i18n.getLocalizedString(\"cs.apollo.SendWithinBoA\"));"
+        }]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "AS_Form_h00b4b0a0af9459c840fe2495b724fd1": {
+        "id": "AS_Form_h00b4b0a0af9459c840fe2495b724fd1",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "CopyfrmTransferDashboard",
+            "type": "forms",
+            "platform": null,
+            "KUID": "ffb959a3e4974bcdae6dadc1def505ee"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_preShow_i42e7dd8390a4155a00ec7af59591332",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.formPreshow();"
+        }]
+    }
+}

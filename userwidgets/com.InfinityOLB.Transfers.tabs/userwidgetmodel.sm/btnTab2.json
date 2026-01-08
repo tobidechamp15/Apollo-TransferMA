@@ -1,0 +1,73 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "50dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        2,
+        0,
+        2,
+        0
+    ],
+    "_skin_": "sb0c5081d0aa4ac2a5fe0d0b032e4665",
+    "_text_": "Tab 2",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "accessibilityconfig": {
+        "a11yARIA": {
+            "role": "tab"
+        }
+    },
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "desktopweb": {
+        "padding": [
+            10,
+            4,
+            10,
+            4
+        ],
+        "paddingInPixel": true
+    },
+    "displaytext": true,
+    "focusskin": null,
+    "id": "btnTab2",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "i338f1165c104ea28c621ef724308ae7",
+    "name": "kony.ui.Button",
+    "paddinginpixel": false,
+    "parent": "flxMain",
+    "pf": "userwidgetmodel",
+    "responsiveData": {
+        "b2": {
+            "text": "Tab 2"
+        },
+        "b3": {},
+        "b4": {}
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "wType": "Button",
+    "zindex": 1
+}

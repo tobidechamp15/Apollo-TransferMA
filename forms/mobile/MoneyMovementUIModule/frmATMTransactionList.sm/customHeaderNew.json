@@ -1,0 +1,139 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "7%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s24c92fc23b14f5484b693ee9b8a9b35",
+    "_top_": {
+        "type": "string",
+        "value": "1%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "clipbounds": true,
+    "containerweight": 0,
+    "dataDiffs": {
+        "btnCancel": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c7ccef0855434799b1998fbaf91a9382",
+                "srcKUID": "d588cc0539344fa4baee8eff659c721e",
+                "wType": "Button"
+            },
+            "i18n_text": "cs.apollo.Cancel"
+        },
+        "customHeaderNew": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "a5fc1e95c19143e09c7a5524c6b564db",
+                "srcKUID": "h11dbe5a0ea44089bd10cae6c9807a48",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "height": {
+                "Default": {
+                    "type": "string",
+                    "value": "7%"
+                }
+            },
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "1%"
+                }
+            }
+        },
+        "flxBack": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "decf49411f6b4aeb83e278b2e4eaffaa",
+                "srcKUID": "fc5e1fbf12e3457bbac54e88e89e4304",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxIcon": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f90d7074054341b8a7827f721778d5e0",
+                "srcKUID": "d5a42f3e90374623b6e095eb5a62d9b1",
+                "wType": "FlexContainer"
+            }
+        },
+        "imgBack": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j5c9306525454b1aa35786c40c6620d4",
+                "srcKUID": "cbaf36c0b2284d2a870ade570a4f99ac",
+                "wType": "Image"
+            },
+            "src": "apollobackicon.png"
+        },
+        "imgIcon": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j1e7c239c1e74237a75aa2b23bbe8abf",
+                "srcKUID": "fe2c534390c846feb124081533f9fa7e",
+                "wType": "Image"
+            }
+        },
+        "lblScreenName": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bf994d39749f4ecc895f56421b065191",
+                "srcKUID": "bd5fff0d56c64e82b14c52c3bf176514",
+                "wType": "Label"
+            },
+            "i18n_text": "cs.apollo.ATMWithdrawal",
+            "text": "ATM Withdrawal"
+        }
+    },
+    "enablescrolling": true,
+    "id": "customHeaderNew",
+    "info": null,
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "a5fc1e95c19143e09c7a5524c6b564db",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxMainView",
+    "pf": "frmATMTransactionList",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "h11dbe5a0ea44089bd10cae6c9807a48",
+    "wType": "UserWidgetInstance",
+    "zindex": 1
+}

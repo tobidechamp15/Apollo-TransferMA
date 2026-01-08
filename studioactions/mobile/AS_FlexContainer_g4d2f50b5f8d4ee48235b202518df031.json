@@ -1,0 +1,22 @@
+{
+    "AS_FlexContainer_g4d2f50b5f8d4ee48235b202518df031": {
+        "id": "AS_FlexContainer_g4d2f50b5f8d4ee48235b202518df031",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "CopyfrmTransferDashboard",
+            "type": "forms",
+            "platform": null,
+            "KUID": "ffb959a3e4974bcdae6dadc1def505ee"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_c00b1a81ed6c42d8843399fb2b3d5eaa",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"Other Bank\", kony.i18n.getLocalizedString(\"cs.apollo.SendToOtherBank\"));"
+        }]
+    }
+}

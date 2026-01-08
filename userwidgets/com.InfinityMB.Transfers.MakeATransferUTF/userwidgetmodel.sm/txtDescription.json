@@ -1,0 +1,102 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizTextArea2",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "55dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "20dp"
+    },
+    "_margin_": [
+        2,
+        2,
+        2,
+        2
+    ],
+    "_padding_": [
+        10,
+        10,
+        1,
+        3
+    ],
+    "_placeholder_": "Note (Optional)",
+    "_right_": {
+        "type": "string",
+        "value": "20dp"
+    },
+    "_skin_": "sf6c752e0caa4e1dbc9593912be683cb",
+    "_text_": "\n",
+    "_top_": {
+        "type": "string",
+        "value": "25dp"
+    },
+    "accessibilityconfig": {
+        "a11yLabel": "Enter Here",
+        "a11yLabeli18n": "i18n.konybb.Common.Enterhere"
+    },
+    "android": {
+        "padding": [
+            10,
+            10,
+            1,
+            3
+        ],
+        "paddingInPixel": true,
+        "psp": {
+            "placeholderSkin": "s3f578687b914c7796f11024f335a5c1"
+        }
+    },
+    "androidwearos": {
+        "psp": {}
+    },
+    "autocapitalize": "sentences",
+    "autocomplete": false,
+    "autocorrect": false,
+    "autofilter": false,
+    "canUpdateUI": true,
+    "closebuttontext": "",
+    "containerheight": "",
+    "containerheightmode": 1,
+    "containerweight": 100,
+    "contentalignment": 1,
+    "focusskin": "sf2df6e242724ff78f735c2606ee0b44",
+    "id": "txtDescription",
+    "info": null,
+    "iphone": {
+        "padding": [
+            10,
+            10,
+            1,
+            3
+        ],
+        "paddingInPixel": true
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "keyboardstyle": "A",
+    "keyboardtype": "A",
+    "kuid": "cd153335b4ed46f287f1da7ff85a3c50",
+    "mode": "A",
+    "name": "kony.ui.TextArea2",
+    "numberofvisiblelines": 3,
+    "paddinginpixel": false,
+    "parent": "flxDescription",
+    "pf": "userwidgetmodel",
+    "placeholderi18n": "kony.mb.common.DescriptionOptional",
+    "placeholderskin": "s3f578687b914c7796f11024f335a5c1",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "securetextentry": false,
+    "showoprogressindicator": false,
+    "showprogressindicator": false,
+    "tabrcandroid": {
+        "psp": {}
+    },
+    "textinputmode": "A",
+    "tooltip": "",
+    "viewtype": "default",
+    "wType": "TextArea",
+    "zindex": 10
+}

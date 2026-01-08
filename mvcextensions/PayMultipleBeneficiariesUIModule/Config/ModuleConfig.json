@@ -1,0 +1,42 @@
+{
+    "Forms": {
+        "desktop": {
+            "frmBulkBeneficiariesLanding": {
+                "Controller": "PayMultipleBeneficiariesUIModule/frmBulkBeneficiariesLandingController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "PayMultipleBeneficiariesUIModule/frmBulkBeneficiariesLanding",
+                "friendlyName": "frmBulkBeneficiariesLanding"
+            },
+            "frmBulkBeneficiariesSelected": {
+                "Controller": "PayMultipleBeneficiariesUIModule/frmBulkBeneficiariesSelectedController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "PayMultipleBeneficiariesUIModule/frmBulkBeneficiariesSelected",
+                "friendlyName": "frmBulkBeneficiariesSelected"
+            },
+            "frmBulkBeneficiariesSelectedAcknowledgement": {
+                "Controller": "PayMultipleBeneficiariesUIModule/frmBulkBeneficiariesSelectedAcknowledgementController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "PayMultipleBeneficiariesUIModule/frmBulkBeneficiariesSelectedAcknowledgement",
+                "friendlyName": "frmBulkBeneficiariesSelectedAcknowledgement"
+            },
+            "frmBulkBeneficiariesSelectedConfirm": {
+                "Controller": "PayMultipleBeneficiariesUIModule/frmBulkBeneficiariesSelectedConfirmController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "PayMultipleBeneficiariesUIModule/frmBulkBeneficiariesSelectedConfirm",
+                "friendlyName": "frmBulkBeneficiariesSelectedConfirm"
+            }
+        }
+    },
+    "ModuleName": "PayMultipleBeneficiariesUIModule",
+    "ModuleType": "UIModule",
+    "PresentationControllerConfig": {
+        "Default": {
+            "PresentationControllerClass": "PayMultipleBeneficiariesUIModule/PresentationControllers/PresentationController",
+            "PresentationExtensions": []
+        }
+    }
+}

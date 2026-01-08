@@ -1,0 +1,22 @@
+{
+    "AS_FlexContainer_f719c83c2c3a4d4c984b244723416631": {
+        "id": "AS_FlexContainer_f719c83c2c3a4d4c984b244723416631",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "CopyfrmTransferDashboard",
+            "type": "forms",
+            "platform": null,
+            "KUID": "ffb959a3e4974bcdae6dadc1def505ee"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_af9df56f690547a18cfdfe43ee4c634b",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.initiateTransactionFlow(\"ATM Withdrawal\", kony.i18n.getLocalizedString(\"cs.apollo.ATMWithdrawal\"));"
+        }]
+    }
+}

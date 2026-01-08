@@ -1,0 +1,410 @@
+{
+    "Forms": {
+        "mobile": {
+            "frmBenAddressEurope": {
+                "Controller": "TransferEuropeUIModule/frmBenAddressEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmBenAddressEurope",
+                "friendlyName": "frmBenAddressEurope"
+            },
+            "frmBenCountryEurope": {
+                "Controller": "TransferEuropeUIModule/frmBenCountryEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmBenCountryEurope",
+                "friendlyName": "frmBenCountryEurope"
+            },
+            "frmBenEmailAddressEurope": {
+                "Controller": "TransferEuropeUIModule/frmBenEmailAddressEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmBenEmailAddressEurope",
+                "friendlyName": "frmBenEmailAddressEurope"
+            },
+            "frmBenNameEurope": {
+                "Controller": "TransferEuropeUIModule/frmBenNameEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmBenNameEurope",
+                "friendlyName": "frmBenNameEurope"
+            },
+            "frmBenSwiftCodeEurope": {
+                "Controller": "TransferEuropeUIModule/frmBenSwiftCodeEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmBenSwiftCodeEurope",
+                "friendlyName": "frmBenSwiftCodeEurope"
+            },
+            "frmBenVerifyDetailsEurope": {
+                "Controller": "TransferEuropeUIModule/frmBenVerifyDetailsEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmBenVerifyDetailsEurope",
+                "friendlyName": "frmBenVerifyDetailsEurope"
+            },
+            "frmChargesBreakdownEurope": {
+                "Controller": "TransferEuropeUIModule/frmChargesBreakdownEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmChargesBreakdownEurope",
+                "friendlyName": "frmChargesBreakdownEurope"
+            },
+            "frmDirectDebitsDetailsEurope": {
+                "Controller": "TransferEuropeUIModule/frmDirectDebitsDetailsEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmDirectDebitsDetailsEurope",
+                "friendlyName": "frmDirectDebitsDetailsEurope"
+            },
+            "frmEnterBenAccNoEurope": {
+                "Controller": "TransferEuropeUIModule/frmEnterBenAccNoEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEnterBenAccNoEurope",
+                "friendlyName": "frmEnterBenAccNoEurope"
+            },
+            "frmEuropeConfirmation": {
+                "Controller": "TransferEuropeUIModule/frmEuropeConfirmationController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeConfirmation",
+                "friendlyName": "frmEuropeConfirmation"
+            },
+            "frmEuropeCreditCardDetails": {
+                "Controller": "TransferEuropeUIModule/frmEuropeCreditCardDetailsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeCreditCardDetails",
+                "friendlyName": "frmEuropeCreditCardDetails"
+            },
+            "frmEuropeDuration": {
+                "Controller": "TransferEuropeUIModule/frmEuropeDurationController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeDuration",
+                "friendlyName": "frmEuropeDuration"
+            },
+            "frmEuropeEndDate": {
+                "Controller": "TransferEuropeUIModule/frmEuropeEndDateController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeEndDate",
+                "friendlyName": "frmEuropeEndDate"
+            },
+            "frmEuropeFeePayment": {
+                "Controller": "TransferEuropeUIModule/frmEuropeFeePaymentController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeFeePayment",
+                "friendlyName": "frmEuropeFeePayment"
+            },
+            "frmEuropeFilterTransaction": {
+                "Controller": "TransferEuropeUIModule/frmEuropeFilterTransactionController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeFilterTransaction",
+                "friendlyName": "frmEuropeFilterTransaction"
+            },
+            "frmEuropeFrequency": {
+                "Controller": "TransferEuropeUIModule/frmEuropeFrequencyController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeFrequency",
+                "friendlyName": "frmEuropeFrequency"
+            },
+            "frmEuropeNumberOfTransfers": {
+                "Controller": "TransferEuropeUIModule/frmEuropeNumberOfTransfersController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeNumberOfTransfers",
+                "friendlyName": "frmEuropeNumberOfTransfers"
+            },
+            "frmEuropePaymentMedium": {
+                "Controller": "TransferEuropeUIModule/frmEuropePaymentMediumController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropePaymentMedium",
+                "friendlyName": "frmEuropePaymentMedium"
+            },
+            "frmEuropeSelectCurrency": {
+                "Controller": "TransferEuropeUIModule/frmEuropeSelectCurrencyController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeSelectCurrency",
+                "friendlyName": "frmEuropeSelectCurrency"
+            },
+            "frmEuropeStartDate": {
+                "Controller": "TransferEuropeUIModule/frmEuropeStartDateController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeStartDate",
+                "friendlyName": "frmEuropeStartDate"
+            },
+            "frmEuropeTransactionDetails": {
+                "Controller": "TransferEuropeUIModule/frmEuropeTransactionDetailsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeTransactionDetails",
+                "friendlyName": "frmEuropeTransactionDetails"
+            },
+            "frmEuropeTransferActivities": {
+                "Controller": "TransferEuropeUIModule/frmEuropeTransferActivitiesController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeTransferActivities",
+                "friendlyName": "frmEuropeTransferActivities"
+            },
+            "frmEuropeTransferAmount": {
+                "Controller": "TransferEuropeUIModule/frmEuropeTransferAmountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeTransferAmount",
+                "friendlyName": "frmEuropeTransferAmount"
+            },
+            "frmEuropeTransferFromAccount": {
+                "Controller": "TransferEuropeUIModule/frmEuropeTransferFromAccountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeTransferFromAccount",
+                "friendlyName": "frmEuropeTransferFromAccount"
+            },
+            "frmEuropeTransferReference": {
+                "Controller": "TransferEuropeUIModule/frmEuropeTransferReferenceController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeTransferReference",
+                "friendlyName": "frmEuropeTransferReference"
+            },
+            "frmEuropeTransferToAccount": {
+                "Controller": "TransferEuropeUIModule/frmEuropeTransferToAccountController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeTransferToAccount",
+                "friendlyName": "frmEuropeTransferToAccount"
+            },
+            "frmEuropeTransferToAccountNewBen": {
+                "Controller": "TransferEuropeUIModule/frmEuropeTransferToAccountNewBenController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeTransferToAccountNewBen",
+                "friendlyName": "frmEuropeTransferToAccountNewBen"
+            },
+            "frmEuropeTransferToAccountNewBenName": {
+                "Controller": "TransferEuropeUIModule/frmEuropeTransferToAccountNewBenNameController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeTransferToAccountNewBenName",
+                "friendlyName": "frmEuropeTransferToAccountNewBenName"
+            },
+            "frmEuropeTransferToAccountSM": {
+                "Controller": "TransferEuropeUIModule/frmEuropeTransferToAccountSMController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeTransferToAccountSM",
+                "friendlyName": "frmEuropeTransferToAccountSM"
+            },
+            "frmEuropeVerifyTransferDetails": {
+                "Controller": "TransferEuropeUIModule/frmEuropeVerifyTransferDetailsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmEuropeVerifyTransferDetails",
+                "friendlyName": "frmEuropeVerifyTransferDetails"
+            },
+            "frmLookUpResults": {
+                "Controller": "TransferEuropeUIModule/frmLookUpResultsController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmLookUpResults",
+                "friendlyName": "frmLookUpResults"
+            },
+            "frmManageEditRecipientEurope": {
+                "Controller": "TransferEuropeUIModule/frmManageEditRecipientEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmManageEditRecipientEurope",
+                "friendlyName": "frmManageEditRecipientEurope"
+            },
+            "frmManageRecipientTypeEurope": {
+                "Controller": "TransferEuropeUIModule/frmManageRecipientTypeEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmManageRecipientTypeEurope",
+                "friendlyName": "frmManageRecipientTypeEurope"
+            },
+            "frmManageTransferRecipientEurope": {
+                "Controller": "TransferEuropeUIModule/frmManageTransferRecipientEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmManageTransferRecipientEurope",
+                "friendlyName": "frmManageTransferRecipientEurope"
+            },
+            "frmManageTransferRecipientInfoEurope": {
+                "Controller": "TransferEuropeUIModule/frmManageTransferRecipientInfoEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmManageTransferRecipientInfoEurope",
+                "friendlyName": "frmManageTransferRecipientInfoEurope"
+            },
+            "frmRecurringDetailsEurope": {
+                "Controller": "TransferEuropeUIModule/frmRecurringDetailsEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmRecurringDetailsEurope",
+                "friendlyName": "frmRecurringDetailsEurope"
+            },
+            "frmTransactionModeEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransactionModeEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransactionModeEurope",
+                "friendlyName": "frmTransactionModeEurope"
+            },
+            "frmTransferActivitiesDirectDebitsEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransferActivitiesDirectDebitsEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransferActivitiesDirectDebitsEurope",
+                "friendlyName": "frmTransferActivitiesDirectDebitsEurope"
+            },
+            "frmTransferActivitiesRecurringEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransferActivitiesRecurringEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransferActivitiesRecurringEurope",
+                "friendlyName": "frmTransferActivitiesRecurringEurope"
+            },
+            "frmTransferActivitiesTransfersEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransferActivitiesTransfersEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransferActivitiesTransfersEurope",
+                "friendlyName": "frmTransferActivitiesTransfersEurope"
+            },
+            "frmTransferAmountEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransferAmountEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransferAmountEurope",
+                "friendlyName": "frmTransferAmountEurope"
+            },
+            "frmTransferEuropeSearchSwiftCode": {
+                "Controller": "TransferEuropeUIModule/frmTransferEuropeSearchSwiftCodeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransferEuropeSearchSwiftCode",
+                "friendlyName": "frmTransferEuropeSearchSwiftCode"
+            },
+            "frmTransferFrequencyEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransferFrequencyEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransferFrequencyEurope",
+                "friendlyName": "frmTransferFrequencyEurope"
+            },
+            "frmTransferToAccountInterEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransferToAccountInterEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransferToAccountInterEurope",
+                "friendlyName": "frmTransferToAccountInterEurope"
+            },
+            "frmTransfersDetailsEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransfersDetailsEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransfersDetailsEurope",
+                "friendlyName": "frmTransfersDetailsEurope"
+            },
+            "frmTransfersFromAccountEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransfersFromAccountEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransfersFromAccountEurope",
+                "friendlyName": "frmTransfersFromAccountEurope"
+            },
+            "frmTransfersManageRecipientList": {
+                "Controller": "TransferEuropeUIModule/frmTransfersManageRecipientListController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransfersManageRecipientList",
+                "friendlyName": "frmTransfersManageRecipientList"
+            },
+            "frmTransfersPaymentMedium": {
+                "Controller": "TransferEuropeUIModule/frmTransfersPaymentMediumController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransfersPaymentMedium",
+                "friendlyName": "frmTransfersPaymentMedium"
+            },
+            "frmTransfersPhoneNumberEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransfersPhoneNumberEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransfersPhoneNumberEurope",
+                "friendlyName": "frmTransfersPhoneNumberEurope"
+            },
+            "frmTransfersRecipientNameEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransfersRecipientNameEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransfersRecipientNameEurope",
+                "friendlyName": "frmTransfersRecipientNameEurope"
+            },
+            "frmTransfersSwiftCodeEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransfersSwiftCodeEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransfersSwiftCodeEurope",
+                "friendlyName": "frmTransfersSwiftCodeEurope"
+            },
+            "frmTransfersToAccountDBXEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransfersToAccountDBXEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransfersToAccountDBXEurope",
+                "friendlyName": "frmTransfersToAccountDBXEurope"
+            },
+            "frmTransfersToAccountEurope": {
+                "Controller": "TransferEuropeUIModule/frmTransfersToAccountEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransfersToAccountEurope",
+                "friendlyName": "frmTransfersToAccountEurope"
+            },
+            "frmTransfersToRecipientList": {
+                "Controller": "TransferEuropeUIModule/frmTransfersToRecipientListController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmTransfersToRecipientList",
+                "friendlyName": "frmTransfersToRecipientList"
+            },
+            "frmtransfersAccountNumberEurope": {
+                "Controller": "TransferEuropeUIModule/frmtransfersAccountNumberEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmtransfersAccountNumberEurope",
+                "friendlyName": "frmtransfersAccountNumberEurope"
+            },
+            "frmtransfersIBANEurope": {
+                "Controller": "TransferEuropeUIModule/frmtransfersIBANEuropeController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "TransferEuropeUIModule/frmtransfersIBANEurope",
+                "friendlyName": "frmtransfersIBANEurope"
+            }
+        }
+    },
+    "ModuleName": "TransferEuropeUIModule",
+    "ModuleType": "UIModule",
+    "PresentationControllerConfig": {
+        "Default": {
+            "PresentationControllerClass": "TransferEuropeUIModule/PresentationControllers/PresentationController",
+            "PresentationExtensions": []
+        },
+        "Mobile": {
+            "PresentationControllerClass": "TransferEuropeUIModule/PresentationControllers/PresentationController_Mobile",
+            "PresentationExtensions": []
+        }
+    }
+}
